@@ -101,16 +101,19 @@ jobs:
 
       - name: Commit published LPs and GBP queue
         run: |
-          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+          # Restore the patch used only by the generator before staging publishable output.
+          git restore --worktree -- scripts/auto-publish.mjs
+          git add products categories guides articles about assets/products data/products.json data/products-public.json data/products-public.js data/products-detailed.json data/commerce-candidates.json data/commerce-readiness.json data/editorial-state.json data/gbp-pending.json index.html sitemap.xml w2-sitemap.xml robots.txt llms.txt llms-full.txt
+          if git diff --cached --quiet --exit-code; then
             echo "No queued products or discovery updates."
           else
+            status=$?
+            if [ "$status" -ne 1 ]; then
+              exit "$status"
+            fi
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add products categories guides articles about assets/products data/products.json data/products-public.json data/products-public.js data/products-detailed.json data/commerce-candidates.json data/commerce-readiness.json data/editorial-state.json data/gbp-pending.json index.html sitemap.xml w2-sitemap.xml robots.txt llms.txt llms-full.txt
             git commit -m "Auto-publish products and discovery pages"
-            # apply-scene-copy-patch.mjs temporarily edits the publisher only for this run.
-            # Restore that runtime-only change so it cannot block the rebase/push step.
-            git restore scripts/auto-publish.mjs
             git fetch origin main
             git rebase origin/main
             git push
