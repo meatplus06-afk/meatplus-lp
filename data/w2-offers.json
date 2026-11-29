@@ -1,6 +1,6 @@
 {
   "status": "preparation_only",
-  "fetchedAt": "2026-11-28T02:48:50.311324+00:00",
+  "fetchedAt": "2026-11-29T01:25:31.100065+00:00",
   "source": "anonymous W2 storefront product detail API",
   "productCount": 61,
   "fetchedProductCount": 61,
@@ -10,14 +10,14 @@
     {
       "productId": "a001",
       "item_id": "a001",
-      "title": "九州産黒毛和牛大判霜降り切り落とし　",
+      "title": "九州産黒毛和牛大判霜降り切り落とし",
       "url": "https://meat-plus.club/%E4%B9%9D%E5%B7%9E%E7%94%A3%E9%BB%92%E6%AF%9B%E5%92%8C%E7%89%9B%E5%A4%A7%E5%88%A4%E9%9C%9C%E9%99%8D%E3%82%8A%E5%88%87%E3%82%8A%E8%90%BD%E3%81%A8%E3%81%97%E3%80%80/product/a001/",
       "image_url": "https://meat-plus.club/Contents/ProductImages/0/a001_LL.jpg",
       "price": "3800.0 JPY",
       "availability": "in_stock",
       "hasVariations": false,
       "variantNames": {
-        "name1": "九州産黒毛和牛大判霜降り切り落とし　"
+        "name1": "九州産黒毛和牛大判霜降り切り落とし"
       },
       "canPurchase": true,
       "subscriptionOnly": false,
@@ -178,14 +178,14 @@
     {
       "productId": "b001",
       "item_id": "b001",
-      "title": "国産豚バラエティセット｜MEAT PLUS公式通販",
+      "title": "国産豚バラエティセット 1.1kg（ロース・バラ・豚コマ）",
       "url": "https://meat-plus.club/%E5%9B%BD%E7%94%A3%E8%B1%9A%E3%83%90%E3%83%A9%E3%82%A8%E3%83%86%E3%82%A3%E3%82%BB%E3%83%83%E3%83%88%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/b001/",
       "image_url": "https://meat-plus.club/Contents/ProductImages/0/b001_LL.jpg",
       "price": "5580.0 JPY",
       "availability": "in_stock",
       "hasVariations": false,
       "variantNames": {
-        "name1": "国産豚バラエティセット｜MEAT PLUS公式通販"
+        "name1": "国産豚バラエティセット 1.1kg（ロース・バラ・豚コマ）"
       },
       "canPurchase": true,
       "subscriptionOnly": false
@@ -193,14 +193,14 @@
     {
       "productId": "e002",
       "item_id": "e002",
-      "title": "馬刺し/赤身｜MEAT PLUS公式通販",
+      "title": "馬刺し（赤身）",
       "url": "https://meat-plus.club/%E9%A6%AC%E5%88%BA%E3%81%97-%E8%B5%A4%E8%BA%AB%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/e002/",
       "image_url": "https://meat-plus.club/Contents/ProductImages/0/e002_LL.jpg",
       "price": "680.0 JPY",
       "availability": "in_stock",
       "hasVariations": false,
       "variantNames": {
-        "name1": "馬刺し/赤身｜MEAT PLUS公式通販"
+        "name1": "馬刺し（赤身）"
       },
       "canPurchase": true,
       "subscriptionOnly": false
@@ -771,14 +771,14 @@
     {
       "productId": "i035",
       "item_id": "j035",
-      "title": "創業の味！ちょっと大きな国産生餃子｜MEAT PLUS公式通販",
+      "title": "創業の味！ちょっと大きな国産生餃子",
       "url": "https://meat-plus.club/%E5%89%B5%E6%A5%AD%E3%81%AE%E5%91%B3%EF%BC%81%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E5%A4%A7%E3%81%8D%E3%81%AA%E5%9B%BD%E7%94%A3%E7%94%9F%E9%A4%83%E5%AD%90%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/j035/",
       "image_url": "https://meat-plus.club/Contents/ProductImages/0/j035_LL.jpg",
       "price": "1980.0 JPY",
       "availability": "in_stock",
       "hasVariations": false,
       "variantNames": {
-        "name1": "創業の味！ちょっと大きな国産生餃子｜MEAT PLUS公式通販"
+        "name1": "創業の味！ちょっと大きな国産生餃子"
       },
       "canPurchase": true,
       "subscriptionOnly": false,
@@ -787,14 +787,14 @@
     {
       "productId": "i036",
       "item_id": "j036",
-      "title": "国産ひとくち小粒生餃子｜MEAT PLUS公式通販",
+      "title": "国産ひとくち小粒生餃子",
       "url": "https://meat-plus.club/%E5%9B%BD%E7%94%A3%E3%81%B2%E3%81%A8%E3%81%8F%E3%81%A1%E5%B0%8F%E7%B2%92%E7%94%9F%E9%A4%83%E5%AD%90%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/j036/",
       "image_url": "https://meat-plus.club/Contents/ProductImages/0/j036_LL.jpg",
       "price": "1480.0 JPY",
       "availability": "in_stock",
       "hasVariations": false,
       "variantNames": {
-        "name1": "国産ひとくち小粒生餃子｜MEAT PLUS公式通販"
+        "name1": "国産ひとくち小粒生餃子"
       },
       "canPurchase": true,
       "subscriptionOnly": false,
@@ -1194,14 +1194,14 @@
     {
       "productId": "k010",
       "item_id": "k010",
-      "title": "オーガニック 熟成干し芋｜MEAT PLUS公式通販",
+      "title": "オーガニック 熟成干し芋",
       "url": "https://meat-plus.club/%E3%82%AA%E3%83%BC%E3%82%AC%E3%83%8B%E3%83%83%E3%82%AF+%E7%86%9F%E6%88%90%E5%B9%B2%E3%81%97%E8%8A%8B%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/k010/",
       "image_url": "https://meat-plus.club/Contents/ProductImages/0/k010_LL.jpg",
       "price": "1380.0 JPY",
       "availability": "in_stock",
       "hasVariations": false,
       "variantNames": {
-        "name1": "オーガニック 熟成干し芋｜MEAT PLUS公式通販"
+        "name1": "オーガニック 熟成干し芋"
       },
       "canPurchase": true,
       "subscriptionOnly": false
@@ -1209,14 +1209,14 @@
     {
       "productId": "k011",
       "item_id": "k011",
-      "title": "濃密 甘熟いも｜MEAT PLUS公式通販",
+      "title": "濃密 甘熟いも",
       "url": "https://meat-plus.club/%E6%BF%83%E5%AF%86+%E7%94%98%E7%86%9F%E3%81%84%E3%82%82%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/k011/",
       "image_url": "https://meat-plus.club/Contents/ProductImages/0/k011_LL.jpg",
       "price": "1380.0 JPY",
       "availability": "in_stock",
       "hasVariations": false,
       "variantNames": {
-        "name1": "濃密 甘熟いも｜MEAT PLUS公式通販"
+        "name1": "濃密 甘熟いも"
       },
       "canPurchase": true,
       "subscriptionOnly": false
