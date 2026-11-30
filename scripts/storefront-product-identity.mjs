@@ -48,7 +48,12 @@ export async function verifyMappedStorefront(product, fetchPage = fetch) {
   const cells = [...html.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>\s*<td\b[^>]*>([\s\S]*?)<\/td>/gi)]
     .map(([, key, value]) => [normalize(decode(key.replace(/<[^>]*>/g, ''))), normalize(decode(value.replace(/<[^>]*>/g, '')))]);
   const identity = identities[id];
-  if (!canonical || validatePurchaseUrl(id, decode(canonical)) !== expected || shopId !== identity.storefrontProductId ||
+  // W2 may shorten the HTML canonical independently of its working public URL.
+  // Permit only the exact reviewed canonical here, never in feed or redirect checks.
+  const htmlCanonical = canonical && decode(canonical);
+  const canonicalMatches = htmlCanonical && (htmlCanonical === identity.htmlCanonicalUrl ||
+    validatePurchaseUrl(id, htmlCanonical) === expected);
+  if (!canonicalMatches || shopId !== identity.storefrontProductId ||
       !normalize(title).startsWith(normalize(identity.productName)) ||
       !cells.some(([key, value]) => key === '商品規格' && value === normalize(identity.specification)))
     throw new Error('Live storefront identity mismatch: ' + id);
