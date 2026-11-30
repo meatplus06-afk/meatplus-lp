@@ -160,8 +160,8 @@
     ]
   },
   "snacks-storage": {
-    "hash": "a60cca6e50926ac85568fd6a78aa513f07293625539856ab7b13e6c6cc7aab83",
-    "modified": "2026-11-04",
+    "hash": "76e12d5704aa3eb2cc6665265a495092a9bdd933beb3edb101fc5e60f533e274",
+    "modified": "2026-11-30",
     "published": "2026-11-04",
     "productIds": [
       "i020",
@@ -174,7 +174,8 @@
       "k002",
       "k003",
       "k006",
-      "k007"
+      "k007",
+      "k012"
     ]
   },
   "meatplus-craft": {
