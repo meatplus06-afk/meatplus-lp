@@ -57,3 +57,20 @@ test('unknown mismatches, variants and unsafe URLs still fail closed', () => {
   assert.throws(() => validatePurchaseUrl('i035', identities.i036.purchaseUrl));
   assert.throws(() => validatePurchaseUrl('i036', identities.i035.purchaseUrl));
 });
+
+for (const [id, row] of Object.entries(identities)) {
+  test(`${id} permits only the reviewed shorter HTML canonical without relaxing URL or product identity`, async () => {
+    assert.ok(row.htmlCanonicalUrl && row.htmlCanonicalUrl !== row.purchaseUrl);
+    const p = product(id), html = (await fixture(id).text()).replace(row.purchaseUrl, row.htmlCanonicalUrl);
+    await verifyMappedStorefront(p, async () => fixture(id, {text: async () => html}));
+    assert.throws(() => validatePurchaseUrl(id, row.htmlCanonicalUrl));
+    await assert.rejects(verifyMappedStorefront(p, async () => fixture(id, {url: row.htmlCanonicalUrl, text: async () => html})));
+    const other = Object.values(identities).find(candidate => candidate !== row);
+    for (const bad of [html.replace(row.htmlCanonicalUrl, other.htmlCanonicalUrl),
+      html.replace(row.htmlCanonicalUrl, row.htmlCanonicalUrl + '?utm_source=other'),
+      html.replace('product-id="' + row.storefrontProductId + '"', 'product-id="' + other.storefrontProductId + '"'),
+      html.replace(row.specification, other.specification)]) {
+      await assert.rejects(verifyMappedStorefront(p, async () => fixture(id, {text: async () => bad})));
+    }
+  });
+}
