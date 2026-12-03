@@ -1,10 +1,10 @@
 {
   "status": "preparation_only",
-  "fetchedAt": "2026-12-02T16:16:49.893355+00:00",
+  "fetchedAt": "2026-12-03T20:36:46.879108+00:00",
   "source": "anonymous W2 storefront product detail API",
-  "productCount": 62,
-  "fetchedProductCount": 62,
-  "itemCount": 84,
+  "productCount": 63,
+  "fetchedProductCount": 63,
+  "itemCount": 85,
   "failures": [],
   "items": [
     {
@@ -1232,6 +1232,21 @@
       "hasVariations": false,
       "variantNames": {
         "name1": "お魚屋さんが選んだ珍味5種セット"
+      },
+      "canPurchase": true,
+      "subscriptionOnly": false
+    },
+    {
+      "productId": "k013",
+      "item_id": "k013",
+      "title": "福岡県名産【あまおう/いちご】",
+      "url": "https://meat-plus.club/%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%90%8D%E7%94%A3%E3%80%90%E3%81%82%E3%81%BE%E3%81%8A%E3%81%86-%E3%81%84%E3%81%A1%E3%81%94%E3%80%91/product/k013/",
+      "image_url": "https://meat-plus.club/Contents/ProductImages/0/k013_LL.jpg",
+      "price": "3680.0 JPY",
+      "availability": "in_stock",
+      "hasVariations": false,
+      "variantNames": {
+        "name1": "福岡県名産【あまおう/いちご】"
       },
       "canPurchase": true,
       "subscriptionOnly": false
