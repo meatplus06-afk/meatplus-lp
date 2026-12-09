@@ -3,12 +3,16 @@
   "submissionReady": false,
   "productCount": 63,
   "itemCount": 85,
-  "pricedItemCount": 85,
-  "storefrontFetchedAt": "2026-12-08T06:48:23.314259+00:00",
+  "pricedItemCount": 83,
+  "storefrontFetchedAt": "2026-12-09T04:53:50.701529+00:00",
   "storefrontSnapshotFresh": true,
-  "pendingProductIds": [],
+  "pendingProductIds": [
+    "k002",
+    "k003"
+  ],
   "blockingFields": [
-    "brand verification per item"
+    "brand verification per item",
+    "current regular price per missing product"
   ],
   "documentation": "https://developers.openai.com/commerce/specs/file-upload/products"
 }

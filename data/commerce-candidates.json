@@ -265,10 +265,8 @@
     "item_id": "k002",
     "title": "素焼き小魚＆ミックスナッツ",
     "url": "https://meat-plus.club/%E7%B4%A0%E7%84%BC%E3%81%8D%E5%B0%8F%E9%AD%9A%EF%BC%86%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9%E3%83%8A%E3%83%83%E3%83%84/product/k002/",
-    "image_url": "https://meat-plus.club/Contents/ProductImages/0/k002_LL.jpg",
-    "availability": "in_stock",
-    "price": "1280.0 JPY",
-    "sale_price": "880.0 JPY"
+    "image_url": "https://meatplus06-afk.github.io/meatplus-lp/assets/products/k002/product-list.jpg",
+    "availability": "unknown"
   },
   {
     "description": "国内産あなご蒲焼　1ｐ。MEAT PLUS公式通販の商品です。保存方法：常温。原産国：日本。製造地：日本。",
@@ -1065,9 +1063,7 @@
     "item_id": "k003",
     "title": "ミックスビーンズ",
     "url": "https://meat-plus.club/%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9%E3%83%93%E3%83%BC%E3%83%B3%E3%82%BA/product/k003/",
-    "image_url": "https://meat-plus.club/Contents/ProductImages/0/k003_LL.jpg",
-    "availability": "in_stock",
-    "price": "1580.0 JPY",
-    "sale_price": "980.0 JPY"
+    "image_url": "https://meatplus06-afk.github.io/meatplus-lp/assets/products/k003/product-list.jpg",
+    "availability": "unknown"
   }
 ]
