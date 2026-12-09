@@ -1,11 +1,20 @@
 {
   "status": "preparation_only",
-  "fetchedAt": "2026-12-08T06:48:23.314259+00:00",
+  "fetchedAt": "2026-12-09T04:53:50.701529+00:00",
   "source": "anonymous W2 storefront product detail API",
   "productCount": 63,
-  "fetchedProductCount": 63,
-  "itemCount": 85,
-  "failures": [],
+  "fetchedProductCount": 61,
+  "itemCount": 83,
+  "failures": [
+    {
+      "productId": "k002",
+      "reason": "HTTPError"
+    },
+    {
+      "productId": "k003",
+      "reason": "HTTPError"
+    }
+  ],
   "items": [
     {
       "productId": "a001",
@@ -1062,38 +1071,6 @@
         "商品選択": "国内産あなご蒲焼　5ｐ"
       },
       "variantUrlVerified": true
-    },
-    {
-      "productId": "k002",
-      "item_id": "k002",
-      "title": "素焼き小魚＆ミックスナッツ",
-      "url": "https://meat-plus.club/%E7%B4%A0%E7%84%BC%E3%81%8D%E5%B0%8F%E9%AD%9A%EF%BC%86%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9%E3%83%8A%E3%83%83%E3%83%84/product/k002/",
-      "image_url": "https://meat-plus.club/Contents/ProductImages/0/k002_LL.jpg",
-      "price": "1280.0 JPY",
-      "availability": "in_stock",
-      "hasVariations": false,
-      "variantNames": {
-        "name1": "素焼き小魚＆ミックスナッツ"
-      },
-      "canPurchase": true,
-      "subscriptionOnly": false,
-      "sale_price": "880.0 JPY"
-    },
-    {
-      "productId": "k003",
-      "item_id": "k003",
-      "title": "ミックスビーンズ",
-      "url": "https://meat-plus.club/%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9%E3%83%93%E3%83%BC%E3%83%B3%E3%82%BA/product/k003/",
-      "image_url": "https://meat-plus.club/Contents/ProductImages/0/k003_LL.jpg",
-      "price": "1580.0 JPY",
-      "availability": "in_stock",
-      "hasVariations": false,
-      "variantNames": {
-        "name1": "ミックスビーンズ"
-      },
-      "canPurchase": true,
-      "subscriptionOnly": false,
-      "sale_price": "980.0 JPY"
     },
     {
       "productId": "k004",
