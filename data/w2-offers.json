@@ -1,6 +1,6 @@
 {
   "status": "preparation_only",
-  "fetchedAt": "2026-12-10T08:55:00.485408+00:00",
+  "fetchedAt": "2026-12-11T10:25:12.749846+00:00",
   "source": "anonymous W2 storefront product detail API",
   "productCount": 63,
   "fetchedProductCount": 61,
@@ -372,15 +372,14 @@
       "title": "博多明太もつ鍋セット　2～3人前セット",
       "url": "https://meat-plus.club/%E5%8D%9A%E5%A4%9A%E6%98%8E%E5%A4%AA%E3%82%82%E3%81%A4%E9%8D%8B%E3%82%BB%E3%83%83%E3%83%88/product/i025/",
       "image_url": "https://meat-plus.club/Contents/ProductImages/0/i025_LL.jpg",
-      "price": "4800.0 JPY",
+      "price": "3800.0 JPY",
       "availability": "in_stock",
       "hasVariations": false,
       "variantNames": {
         "name1": "博多明太もつ鍋セット　2～3人前セット"
       },
       "canPurchase": true,
-      "subscriptionOnly": false,
-      "sale_price": "3800.0 JPY"
+      "subscriptionOnly": false
     },
     {
       "productId": "i026",
