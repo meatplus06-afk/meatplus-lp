@@ -53,8 +53,8 @@
     ]
   },
   "frozen-meat-thawing": {
-    "hash": "af07304be4f772bc5b764a6d65b4550052666f6017f14fa6f18eaa4b9390aa01",
-    "modified": "2026-11-06",
+    "hash": "3fd74373f10dcb35304ddde320a8c8a22cde443f8bee3d3bc952124bf9c76f68",
+    "modified": "2026-12-17",
     "published": "2026-11-04",
     "productIds": [
       "a001",
@@ -70,6 +70,7 @@
       "i030",
       "i031",
       "i032",
+      "i037",
       "m001",
       "m002",
       "m003",
@@ -100,8 +101,8 @@
     ]
   },
   "wagyu-labels": {
-    "hash": "5d3e5b261cd7b99b292e833f17048eaf7f20e4712911499fe111312359a221ce",
-    "modified": "2026-11-04",
+    "hash": "f6bced10dbb31f068a46b71b27e84f7862500e227423105970c6c76355c29b2b",
+    "modified": "2026-12-17",
     "published": "2026-11-04",
     "productIds": [
       "a001",
@@ -110,6 +111,7 @@
       "a025",
       "a026",
       "i024",
+      "i037",
       "m001",
       "m002",
       "m003",
