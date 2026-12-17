@@ -1,10 +1,10 @@
 {
   "status": "preparation_only",
-  "fetchedAt": "2026-12-17T01:28:52.906425+00:00",
+  "fetchedAt": "2026-12-17T23:42:32.137766+00:00",
   "source": "anonymous W2 storefront product detail API",
-  "productCount": 63,
-  "fetchedProductCount": 61,
-  "itemCount": 83,
+  "productCount": 64,
+  "fetchedProductCount": 62,
+  "itemCount": 84,
   "failures": [
     {
       "productId": "k002",
@@ -807,6 +807,21 @@
       "canPurchase": true,
       "subscriptionOnly": false,
       "storefrontProductId": "j036"
+    },
+    {
+      "productId": "i037",
+      "item_id": "i037",
+      "title": "牛肉コロッケ",
+      "url": "https://meat-plus.club/%E7%89%9B%E8%82%89%E3%82%B3%E3%83%AD%E3%83%83%E3%82%B1/product/i037/",
+      "image_url": "https://meat-plus.club/Contents/ProductImages/0/i037_LL.jpg",
+      "price": "1080.0 JPY",
+      "availability": "in_stock",
+      "hasVariations": false,
+      "variantNames": {
+        "name1": "牛肉コロッケ"
+      },
+      "canPurchase": true,
+      "subscriptionOnly": false
     },
     {
       "productId": "i043",
