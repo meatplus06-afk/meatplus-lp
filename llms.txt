@@ -17,7 +17,7 @@
 - [惣菜・加工品](https://meatplus06-afk.github.io/meatplus-lp/categories/prepared-foods/): 22商品
 - [贈り物](https://meatplus06-afk.github.io/meatplus-lp/categories/category-m/): 14商品
 - [豚肉](https://meatplus06-afk.github.io/meatplus-lp/categories/pork/): 1商品
-- [馬・珍しいお肉](https://meatplus06-afk.github.io/meatplus-lp/categories/category-e/): 2商品
+- [馬・珍しいお肉](https://meatplus06-afk.github.io/meatplus-lp/categories/category-e/): 3商品
 
 ## 商品ページ
 - [グラスフェッドビーフヒレステーキ 360g（180ｇ×2枚）](https://meatplus06-afk.github.io/meatplus-lp/products/m014/): 今夜は少し特別なディナーにしませんか？広大な牧草地でのびのび育ったグラスフェッドビーフの、最も柔らかい部位「ヒレ」をご用意しました。赤身肉ならではのしっかりとした肉の旨味と、上品な味わいが口いっぱいに広がります。脂肪が少なく高タンパクなので、健康を気にされる方にもおすすめです。1枚180gの贅沢な厚
@@ -76,6 +76,7 @@
 - [博多味噌もつ鍋セット](https://meatplus06-afk.github.io/meatplus-lp/products/i009/): ・推奨希釈のお水600ｃｃですが、お好みでご調整ください。 ・本場博多の味をお届けします！
 - [博多醤油もつ鍋セット](https://meatplus06-afk.github.io/meatplus-lp/products/i008/): ・推奨希釈のお水600ｃｃですが、お好みでご調整ください。 ・本場博多の味をお届けします！
 - [博多水炊きセット](https://meatplus06-afk.github.io/meatplus-lp/products/i007/): 肌寒い夜、家族で囲む温かいお鍋。そんな食卓の主役に、本場博多の味『水炊き』はいかがでしょうか。このセットの主役は、じっくりと炊き出した鶏の旨味が凝縮された濃厚な白湯スープ。一口飲めば、滋味深いコクと香りが口いっぱいに広がり、心も体もじんわりと温まります。セットの鶏肉は、ぷりぷりとした食感がたまらない
+- [馬刺し/コウネ](https://meatplus06-afk.github.io/meatplus-lp/products/e004/): 今夜の馬刺しに、白いコウネを並べる。モンゴル産の馬たてがみを使った約50gのパックです。 赤身のお肉と一皿に盛る日や、部位ごとの違いをひとくちずつ楽しむ晩酌に。1パック約50gの量で、必要な分を選べます。
 - [馬刺し/タン](https://meatplus06-afk.github.io/meatplus-lp/products/e003/): 「馬刺し/タン」は約50gパックの馬肉タンです。モンゴル産の馬タンを原料に使用し、中国にて加工されています。 お酒のおつまみや毎日の食卓など、希少な馬肉の部位を手軽に楽しみたい場面に適したサイズ感です。1回分として使い切りやすい約50gずつのパックになっています。 本商品は冷凍保存となっており、賞味
 - [馬刺し/赤身](https://meatplus06-afk.github.io/meatplus-lp/products/e002/): ご家庭で馬刺しを楽しめる、赤身肉50gのパックです。食べきりやすいサイズで、冷凍でお届けしますので、お好きなタイミングでお召し上がりいただけます。 原材料は馬肉のみを使用した、赤身の部分です。夕食の一品として、またお酒のお供としても食卓を彩ります。使いやすい50gずつのパックになっているため、必要な
 - [国産豚バラエティセット](https://meatplus06-afk.github.io/meatplus-lp/products/b001/): 国産の豚肉を3種類詰め合わせた、合計1.1kgの「国産豚バラエティセット」です。豚ローススライス、豚バラスライス、豚コマ切れ肉がセットになっており、様々なお料理にお使いいただけます。 セット内容は、使いやすい「豚ローススライス」250g、程よい脂身が特徴の「豚バラスライス」250g、そして炒め物や煮

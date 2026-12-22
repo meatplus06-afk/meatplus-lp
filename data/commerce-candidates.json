@@ -918,6 +918,15 @@
     "sale_price": "1180.0 JPY"
   },
   {
+    "description": "馬刺し/コウネ。商品規格：約50ｇ/ｐ。保存方法：冷凍。原産国：中国。製造地：中国。賞味期限：発送日より3ヶ月。",
+    "seller_name": "株式会社MEAT PLUS",
+    "item_id": "e004",
+    "title": "馬刺し/コウネ",
+    "url": "https://meat-plus.club/%E9%A6%AC%E5%88%BA%E3%81%97-%E3%82%B3%E3%82%A6%E3%83%8D%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/e004/",
+    "image_url": "https://meatplus06-afk.github.io/meatplus-lp/assets/products/e004/product-list.jpg",
+    "availability": "unknown"
+  },
+  {
     "description": "馬刺し/タン。商品規格：約50ｇ/ｐ。保存方法：冷凍。原産国：中国。製造地：中国。賞味期限：発送日より3ヶ月。",
     "seller_name": "株式会社MEAT PLUS",
     "item_id": "e003",

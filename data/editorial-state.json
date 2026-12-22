@@ -162,11 +162,12 @@
     ]
   },
   "snacks-storage": {
-    "hash": "04225d0b299d2496425aaa81186a2c56326ef4f8709049fa6422db22887f1ffd",
-    "modified": "2026-12-19",
+    "hash": "4f027e5c4f017752ce3b0eb4b61f25fd1fe2bbaf3c51600e4fc6bce9f6bb5c8f",
+    "modified": "2026-12-22",
     "published": "2026-11-04",
     "productIds": [
       "e003",
+      "e004",
       "i020",
       "i034",
       "i036",
