@@ -1,10 +1,10 @@
 {
   "status": "preparation_only",
-  "fetchedAt": "2026-12-22T02:14:13.656853+00:00",
+  "fetchedAt": "2026-12-23T00:35:03.937454+00:00",
   "source": "anonymous W2 storefront product detail API",
-  "productCount": 65,
-  "fetchedProductCount": 63,
-  "itemCount": 85,
+  "productCount": 66,
+  "fetchedProductCount": 64,
+  "itemCount": 86,
   "failures": [
     {
       "productId": "k002",
@@ -225,6 +225,21 @@
       "hasVariations": false,
       "variantNames": {
         "name1": "馬刺し/タン｜MEAT PLUS公式通販"
+      },
+      "canPurchase": true,
+      "subscriptionOnly": false
+    },
+    {
+      "productId": "e004",
+      "item_id": "e004",
+      "title": "馬刺し/コウネ｜MEAT PLUS公式通販",
+      "url": "https://meat-plus.club/%E9%A6%AC%E5%88%BA%E3%81%97-%E3%82%B3%E3%82%A6%E3%83%8D%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/e004/",
+      "image_url": "https://meat-plus.club/Contents/ProductImages/0/e004_LL.jpg",
+      "price": "980.0 JPY",
+      "availability": "in_stock",
+      "hasVariations": false,
+      "variantNames": {
+        "name1": "馬刺し/コウネ｜MEAT PLUS公式通販"
       },
       "canPurchase": true,
       "subscriptionOnly": false
