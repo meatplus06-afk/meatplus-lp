@@ -918,6 +918,15 @@
     "sale_price": "1180.0 JPY"
   },
   {
+    "description": "馬刺し/レバー。商品規格：約50ｇ/ｐ。保存方法：冷凍。原産国：モンゴル。製造地：中国。賞味期限：発送日より3ヶ月。",
+    "seller_name": "株式会社MEAT PLUS",
+    "item_id": "e006",
+    "title": "馬刺し/レバー",
+    "url": "https://meat-plus.club/%E9%A6%AC%E5%88%BA%E3%81%97-%E3%83%AC%E3%83%90%E3%83%BC%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/e006/",
+    "image_url": "https://meatplus06-afk.github.io/meatplus-lp/assets/products/e006/product-list.png",
+    "availability": "unknown"
+  },
+  {
     "description": "馬刺し盛り合わせセット。商品規格：4ｐ（約50ｇ×4ｐ）。保存方法：冷凍。原産国：モンゴル。製造地：中国。賞味期限：発送日より3ヶ月。",
     "seller_name": "株式会社MEAT PLUS",
     "item_id": "e005",
