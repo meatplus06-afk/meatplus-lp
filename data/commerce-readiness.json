@@ -3,13 +3,11 @@
   "submissionReady": false,
   "productCount": 68,
   "itemCount": 90,
-  "pricedItemCount": 86,
-  "storefrontFetchedAt": "2026-12-26T00:16:04.258669+00:00",
+  "pricedItemCount": 88,
+  "storefrontFetchedAt": "2026-12-26T23:47:34.415498+00:00",
   "storefrontSnapshotFresh": true,
   "pendingProductIds": [
     "k002",
-    "e006",
-    "e005",
     "k003"
   ],
   "blockingFields": [
