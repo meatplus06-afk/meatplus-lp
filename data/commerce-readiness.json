@@ -1,13 +1,14 @@
 {
   "status": "preparation_only",
   "submissionReady": false,
-  "productCount": 68,
-  "itemCount": 90,
+  "productCount": 69,
+  "itemCount": 91,
   "pricedItemCount": 88,
   "storefrontFetchedAt": "2026-12-29T03:04:35.840165+00:00",
   "storefrontSnapshotFresh": true,
   "pendingProductIds": [
     "k002",
+    "b002",
     "k003"
   ],
   "blockingFields": [
