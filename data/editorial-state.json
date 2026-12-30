@@ -53,8 +53,8 @@
     ]
   },
   "frozen-meat-thawing": {
-    "hash": "52a6dc2836dddaee4879679f639b87b36f3bb4713bd2eeb2b23f5808ceb01044",
-    "modified": "2026-12-29",
+    "hash": "6af675177ce57fcf08da0d610616fcbb3cfc18fb2431d2970cbcc7e4012c8890",
+    "modified": "2026-12-30",
     "published": "2026-11-04",
     "productIds": [
       "a001",
@@ -64,6 +64,7 @@
       "a026",
       "b001",
       "b002",
+      "b003",
       "i008",
       "i009",
       "i025",
