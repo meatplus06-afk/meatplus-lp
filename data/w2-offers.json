@@ -1,10 +1,10 @@
 {
   "status": "preparation_only",
-  "fetchedAt": "2026-12-30T01:24:32.070215+00:00",
+  "fetchedAt": "2026-12-31T01:09:53.859947+00:00",
   "source": "anonymous W2 storefront product detail API",
-  "productCount": 69,
-  "fetchedProductCount": 67,
-  "itemCount": 89,
+  "productCount": 70,
+  "fetchedProductCount": 68,
+  "itemCount": 90,
   "failures": [
     {
       "productId": "k002",
@@ -210,6 +210,21 @@
       "hasVariations": false,
       "variantNames": {
         "name1": "国産豚ローススライス｜MEAT PLUS公式通販"
+      },
+      "canPurchase": true,
+      "subscriptionOnly": false
+    },
+    {
+      "productId": "b003",
+      "item_id": "b003",
+      "title": "豚ローススライス｜MEAT PLUS公式通販",
+      "url": "https://meat-plus.club/%E8%B1%9A%E3%83%AD%E3%83%BC%E3%82%B9%E3%82%B9%E3%83%A9%E3%82%A4%E3%82%B9%EF%BD%9CMEAT+PLUS%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/product/b003/",
+      "image_url": "https://meat-plus.club/Contents/ProductImages/0/b003_LL.jpg",
+      "price": "1780.0 JPY",
+      "availability": "in_stock",
+      "hasVariations": false,
+      "variantNames": {
+        "name1": "豚ローススライス｜MEAT PLUS公式通販"
       },
       "canPurchase": true,
       "subscriptionOnly": false
